@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brightstar Incorporations | We Design. We Create. We Brand. We Print. We Empower.</title>
+<meta name="description" content="Brightstar Incorporations is a one-stop creative solutions company: design, branding, photography, video, printing, publishing and creative education.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#071B35;--royal:#102C50;--gold:#E9A52B;--orange:#F28C28;--off:#F7F8FA;--char:#242B35;
+--bg:#fff;--bg2:#F7F8FA;--text:#242B35;--muted:#566070;--line:#dde2ea;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1626;--bg2:#0e1d33;--text:#eef1f6;--muted:#aab4c3;--line:#26364d;--card:#12243d}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1626;--bg2:#0e1d33;--text:#eef1f6;--muted:#aab4c3;--line:#26364d;--card:#12243d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800}h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:800}h3{font-size:1.15rem;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 1.25rem}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.dark{background:var(--navy);color:#fff;--muted:#b9c4d6;--line:#25405f;--card:var(--royal);--text:#fff}
+.alt{background:var(--bg2)}
+.eyebrow{color:var(--orange);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:.8rem;display:block}
+.lead{color:var(--muted);font-size:1.1rem;max-width:60ch}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font:600 .95rem Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(135deg,var(--gold),var(--orange));color:#071B35}
+.btn-s{border-color:currentColor;background:transparent;color:inherit}
+.row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.card .n{color:var(--gold);font:800 1.6rem Sora,sans-serif}
+.card p{color:var(--muted);margin:.3rem 0 0}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{font:800 1.15rem Sora,sans-serif;text-decoration:none;letter-spacing:.06em;display:flex;align-items:center;gap:.6rem}
+.logo i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--gold),var(--orange));display:grid;place-items:center;color:var(--navy);font-style:normal}
+.logo small{display:block;font:500 .6rem Inter;letter-spacing:.3em;color:var(--gold)}
+nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:.93rem;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{border-color:var(--gold)}
+nav a.btn{padding:.6rem 1.1rem;border:2px solid transparent}
+#menu{display:none;background:none;border:2px solid #fff3;color:#fff;border-radius:8px;padding:.5rem .8rem;font:600 .9rem Inter;cursor:pointer}
+@media(max-width:900px){#menu{display:block}nav{position:absolute;left:0;right:0;top:100%;background:var(--navy);display:none;padding:1rem 1.25rem 1.5rem}nav.open{display:block}nav ul{flex-direction:column;align-items:flex-start;gap:.9rem}}
+.view{display:none}.view.on{display:block}
+.hero{padding:clamp(4rem,11vw,8rem) 0;background:radial-gradient(900px 400px at 85% 0,#1b4b82 0,transparent 60%),var(--navy)}
+.hero h1 span{color:var(--gold)}
+.hero .lead{color:#c9d3e3}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;color:var(--orange);margin-top:.8rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:.45rem 1rem;font:500 .88rem Inter;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.ph{aspect-ratio:4/3;border-radius:10px;background:repeating-linear-gradient(45deg,var(--royal),var(--royal) 12px,#143561 12px,#143561 24px);display:grid;place-items:center;color:#fff9;font-size:.82rem;margin-bottom:1rem;text-align:center;padding:1rem}
+ul.ticks{padding-left:1.1rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-top:2rem}
+.page-h{padding:clamp(3rem,7vw,5rem) 0}
+label{display:block;font-weight:600;font-size:.9rem;margin:1rem 0 .3rem}
+input,select,textarea{width:100%;padding:.75rem .9rem;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+textarea{min-height:100px}
+.err{color:#d6453b;font-size:.82rem;min-height:1em;margin:.2rem 0 0}
+.form{max-width:720px}.form .two{display:grid;gap:0 1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.note{background:var(--bg2);border-left:4px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;color:var(--muted);font-size:.92rem;margin:1.2rem 0}
+pre{white-space:pre-wrap;background:var(--bg2);border:1px solid var(--line);padding:1rem;border-radius:10px;font:.85rem/1.5 Inter}
+footer{background:var(--navy);color:#c9d3e3;padding:3.5rem 0 2rem}
+footer .grid{margin-top:0}footer h3{color:#fff;font-size:.95rem}footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4rem 0}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+.fine{border-top:1px solid #25405f;margin-top:2rem;padding-top:1.2rem;font-size:.82rem}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}
+.view.on{animation:fade .4s ease}
+.hero .eyebrow,.hero h1,.hero .lead,.hero .row{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.hero h1{animation-delay:.12s}.hero .lead{animation-delay:.25s}.hero .row{animation-delay:.38s}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease,box-shadow .25s}.rv.in{opacity:1;transform:none}
+.card{transition:box-shadow .25s,transform .25s}.card.rv.in:hover,a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #0000001f}
+table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{text-align:left;padding:.7rem;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}.tw{overflow-x:auto;margin:1rem 0}
+.pill{display:inline-block;padding:.15rem .7rem;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:.78rem;font-weight:600}
+.trk{display:flex;gap:.5rem;flex-wrap:wrap;list-style:none;padding:0}.trk li{padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.82rem}.trk .d{background:var(--gold);color:var(--navy);border-color:var(--gold)}.trk .c{border-color:var(--orange);color:var(--orange);font-weight:600}
+.doc{position:relative;overflow:hidden;background:#fff;color:#242B35;border:1px solid var(--line);border-radius:12px;padding:clamp(1rem,4vw,2.5rem);--line:#dde2ea}
+.doc.wm:before{content:"SAMPLE · ILLUSTRATIVE FIGURES";position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(1.4rem,5vw,2.6rem) Sora,sans-serif;color:#e9a52b26;transform:rotate(-18deg);pointer-events:none;text-align:center}
+.doc input,.doc textarea{border:0;border-bottom:1px dashed #c3cad6;border-radius:0;padding:.4rem .2rem;background:transparent;color:#242B35}
+.dh{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:3px solid var(--gold);padding-bottom:1rem;margin-bottom:1rem}.dtl{font:800 1.6rem Sora,sans-serif;color:#071B35}
+.doc td:nth-child(n+2),.doc th:nth-child(n+2){text-align:right;width:20%}.doc td input{width:100%}.doc td:nth-child(n+2) input{text-align:right}
+.tot{margin-left:auto;max-width:340px}.tot div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0}.tot .g{font:800 1.15rem Sora,sans-serif;border-top:2px solid #071B35;margin-top:.3rem;padding-top:.6rem}
+@media print{header,footer,.noprint,.page-h{display:none!important}section{padding:0}.doc{border:0}.rv{opacity:1!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#home" aria-label="Brightstar Incorporations home"><i>★</i><span>BRIGHTSTAR<small>INCORPORATIONS</small></span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul>
+<li><a href="#home" data-r="home">Home</a></li><li><a href="#about" data-r="about">About</a></li><li><a href="#services" data-r="services">Services</a></li><li><a href="#portfolio" data-r="portfolio">Portfolio</a></li><li><a href="#academy" data-r="academy">Academy</a></li><li><a href="#contact" data-r="contact">Contact</a></li>
+<li><a href="#login" data-r="login">Client Login</a></li><li><a class="btn btn-p" href="#start">Start a Project</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main id="main">
+<!-- HOME -->
+<div class="view" id="v-home">
+<section class="hero dark"><div class="wrap">
+<span class="eyebrow">We Design. We Create. We Brand. We Print. We Empower.</span>
+<h1>IDEAS DESERVE <span>EXCEPTIONAL</span> EXECUTION.</h1>
+<p class="lead">From creative design and brand development to photography, video production, printing and creative education, Brightstar transforms ideas into meaningful experiences.</p>
+<div class="row"><a class="btn btn-p" href="#start">Start a Project</a><a class="btn btn-s" href="#services">Explore Services</a></div>
+</div></section>
+<section><div class="wrap">
+<span class="eyebrow">Who we are</span><h2>CREATIVITY WITH PURPOSE. EXECUTION WITH EXCELLENCE.</h2>
+<p class="lead">Brightstar is a creative solutions company that combines ideas, strategy and execution, so one team can take a project from first concept to finished, delivered work.</p>
+</div></section>
+<section class="alt"><div class="wrap">
+<span class="eyebrow">What we do</span><h2>Six services. One creative partner.</h2>
+<div class="grid" id="svc-cards"></div>
+</div></section>
+<section class="dark"><div class="wrap">
+<span class="eyebrow">Why Brightstar</span><h2>What we stand for</h2>
+<div class="grid">
+<div class="card"><h3>Creativity</h3><p>Fresh ideas shaped around your purpose and audience.</p></div>
+<div class="card"><h3>Excellence</h3><p>Careful craft and attention to detail in every deliverable.</p></div>
+<div class="card"><h3>Reliability</h3><p>Clear briefs, clear communication and clear next steps.</p></div>
+<div class="card"><h3>Growth</h3><p>Work and training that help people and businesses move forward.</p></div>
+</div></div></section>
+<section><div class="wrap">
+<span class="eyebrow">Featured projects</span><h2>Selected work</h2>
+<div class="note">Placeholders: these tiles are clearly labelled stand-ins. Real Brightstar projects will replace them once supplied.</div>
+<div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+<div class="grid" id="proj"></div>
+</div></section>
+<section class="alt"><div class="wrap">
+<span class="eyebrow">How we work</span><h2>Five simple steps</h2>
+<div class="steps">
+<div class="card"><div class="n">01</div><h3>Discover</h3><p>We learn your goals and audience.</p></div>
+<div class="card"><div class="n">02</div><h3>Brief</h3><p>You share the details through a guided brief.</p></div>
+<div class="card"><div class="n">03</div><h3>Confirm</h3><p>We agree scope, timeline and quotation.</p></div>
+<div class="card"><div class="n">04</div><h3>Create</h3><p>Our team produces your work, with feedback along the way.</p></div>
+<div class="card"><div class="n">05</div><h3>Deliver</h3><p>You receive final files or finished prints.</p></div>
+</div></div></section>
+<section class="dark"><div class="wrap">
+<span class="eyebrow">Brightstar Academy</span><h2>LEARN. CREATE. EARN. GROW.</h2>
+<p class="lead">Brightstar Academy brings creative education into the same home as our studio work, with courses in graphic design and related creative skills.</p>
+<div class="row"><a class="btn btn-p" href="#academy">View Courses</a></div>
+</div></section>
+<section><div class="wrap">
+<span class="eyebrow">Client portal</span><h2>Your projects, in one place</h2>
+<p class="lead">With a Brightstar account, clients will be able to submit briefs, review quotations, track projects and access deliverables.</p>
+<div class="row"><a class="btn btn-p" href="#login">Client Login</a></div>
+</div></section>
+<section class="dark" style="text-align:center"><div class="wrap">
+<h2>HAVE AN IDEA? LET’S MAKE IT HAPPEN.</h2>
+<div class="row" style="justify-content:center"><a class="btn btn-p" href="#start">Start a Project</a></div>
+</div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">About Brightstar</span><h1>A one-stop creative solutions company.</h1>
+<p class="lead">Brightstar offers design, branding, photography, video, printing, publishing and creative education under one roof.</p></div></section>
+<section><div class="wrap">
+<h2>What we do</h2>
+<p class="lead">We help businesses, organisations and individuals communicate clearly and look their best, from a single flyer to a full brand identity, a video, or a printed publication. We also teach: Brightstar Academy shares creative skills with the next generation of designers.</p>
+<h2 style="margin-top:2.5rem">Our values</h2>
+<ul class="ticks"><li><b>Creativity</b>: ideas with purpose.</li><li><b>Excellence</b>: quality in the details.</li><li><b>Reliability</b>: clear process, honest communication.</li><li><b>Growth</b>: for our clients, our team and our students.</li></ul>
+<div class="note">Company history, team profiles and credentials will be added here once supplied by Brightstar.</div>
+<div class="row"><a class="btn btn-p" href="#start">Start a Project</a><a class="btn btn-s" href="#contact" style="color:var(--text)">Contact Us</a></div>
+</div></section>
+</div>
+
+<!-- SERVICES -->
+<div class="view" id="v-services">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Services</span><h1>Everything your idea needs.</h1>
+<p class="lead">Some services will be offered as fixed packages and others by custom quotation. Pricing is confirmed by Brightstar; none is published here.</p></div></section>
+<section><div class="wrap"><div class="grid" id="svc-detail" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))"></div>
+<div class="note">Not sure which service you need? Start a project and choose “Not sure yet”. Our team will guide you. Any suggestion is guidance, not a quotation.</div></div></section>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="view" id="v-portfolio">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Portfolio</span><h1>Our work.</h1><p class="lead">Approved Brightstar projects will appear here.</p></div></section>
+<section><div class="wrap"><div class="note">Placeholders: genuine portfolio pieces have not yet been supplied, so these tiles are labelled stand-ins.</div>
+<div class="filters" role="group" aria-label="Filter projects" id="filters2"></div><div class="grid" id="proj2"></div></div></section>
+</div>
+
+<!-- ACADEMY -->
+<div class="view" id="v-academy">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Brightstar Academy</span><h1>LEARN. CREATE. EARN. GROW.</h1>
+<p class="lead">Creative education from Brightstar, with graphic design teaching and related creative skills.</p></div></section>
+<section><div class="wrap"><h2>Courses</h2>
+<div id="mods" style="display:none"></div><div id="ac"></div>
+<p class="lead">Interested in learning with us? Tell us what you want to learn and we will get back to you.</p>
+<div class="row"><a class="btn btn-p" href="#start" data-svc="Training & Creative Education">Enquire About Training</a><a class="btn btn-s" style="color:var(--text)" href="#learn">My Learning</a></div></div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s talk.</h1></div></section>
+<section><div class="wrap form">
+<form id="cf" novalidate>
+<div class="two"><div><label for="cn">Name</label><input id="cn" required autocomplete="name"><p class="err" id="e-cn"></p></div>
+<div><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"><p class="err" id="e-ce"></p></div></div>
+<label for="cm">Message</label><textarea id="cm" required></textarea><p class="err" id="e-cm"></p>
+<div class="row"><button class="btn btn-p" type="submit">Prepare Message</button></div>
+</form>
+<div id="cout" role="status"></div>
+<div class="note" id="cinfo"></div>
+</div></section>
+</div>
+
+<!-- LOGIN -->
+<div class="view" id="v-login">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Client portal</span><h1>Client Login</h1></div></section>
+<section><div class="wrap"><div class="grid"><a class="card" href="#client" style="text-decoration:none"><h3>Client portal preview</h3><p>Track projects, review quotations, see invoices and pending actions.</p></a><a class="card" href="#staff" style="text-decoration:none"><h3>Staff portal preview</h3><p>Briefs, projects, finance overview, roles and document tools.</p></a></div><div class="note">These are interactive previews with clearly labelled sample data. Real sign-in, email verification, role enforcement and verified Paystack/Flutterwave payments need the backend phase, so no passwords or real records are handled here.</div>
+<p class="lead">In the meantime, you can start a project or contact us.</p>
+<div class="row"><a class="btn btn-p" href="#start">Start a Project</a><a class="btn btn-s" href="#contact" style="color:var(--text)">Contact Us</a></div></div></section>
+</div>
+
+<!-- START -->
+<div class="view" id="v-start">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Start a Project</span><h1>Tell us about your idea.</h1></div></section>
+<section><div class="wrap form">
+<form id="bf" novalidate>
+<div class="two"><div><label for="bn">Name</label><input id="bn" required autocomplete="name"><p class="err" id="e-bn"></p></div>
+<div><label for="be">Email</label><input id="be" type="email" required autocomplete="email"><p class="err" id="e-be"></p></div>
+<div><label for="bp">Phone</label><input id="bp" type="tel" autocomplete="tel"></div>
+<div><label for="bo">Organisation (optional)</label><input id="bo" autocomplete="organization"></div></div>
+<label for="bs">Service</label><select id="bs" required></select><p class="err" id="e-bs"></p>
+<div id="dyn"></div>
+<label for="bt">Project title</label><input id="bt" required><p class="err" id="e-bt"></p>
+<label for="bd">Describe your project and goals</label><textarea id="bd" required></textarea><p class="err" id="e-bd"></p>
+<div class="two"><div><label for="bdl">Deadline (optional)</label><input id="bdl" type="date"></div>
+<div><label for="bb">Budget range (optional)</label><input id="bb" placeholder="e.g. your range in NGN"></div></div>
+<label style="font-weight:400"><input id="bc" type="checkbox" style="width:auto;margin-right:.5rem" required>I agree to be contacted about this brief.</label><p class="err" id="e-bc"></p>
+<div class="row"><button class="btn btn-p" type="submit">Review My Brief</button></div>
+</form>
+<div id="bout" role="status"></div>
+<div class="note" id="binfo"></div>
+</div></section>
+</div>
+<!-- CLIENT PORTAL (preview) -->
+<div class="view" id="v-client">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Client portal · Preview</span><h1>Welcome back, Sample Client</h1></div></section>
+<section><div class="wrap"><div id="cl-live"></div><div class="note"><b>Sample data.</b> Nothing below is a real record. Live records appear here when you are signed in to a Brightstar account.</div>
+<div class="grid"><div class="card"><div class="n">2</div><p>Active projects</p></div><div class="card"><div class="n">2</div><p>Actions waiting for you</p></div><div class="card"><div class="n">1</div><p>Unpaid invoice</p></div><div class="card"><div class="n">1</div><p>Deliverable ready</p></div></div>
+<h2 style="margin-top:2.5rem">My projects</h2><div class="tw"><table><tr><th>Reference</th><th>Project</th><th>Service</th><th>Status</th></tr><tr><td>BSI-SAMPLE-001</td><td>Sample brand identity</td><td>Branding</td><td><span class="pill">Quotation Sent</span></td></tr><tr><td>BSI-SAMPLE-002</td><td>Sample event flyer</td><td>Graphic Design</td><td><span class="pill">In Production</span></td></tr></table></div>
+<h2>Pending actions</h2><div class="row" style="margin-top:0"><a class="btn btn-p" href="#quotation">Review quotation</a><a class="btn btn-s" style="color:var(--text)" href="#invoice">View invoice</a></div>
+<h2 style="margin-top:2.5rem">Project journey</h2><ol class="trk"><li class="d">Brief Received</li><li class="d">Under Review</li><li class="c">Quotation Sent</li><li>Approved</li><li>Deposit Paid</li><li>In Production</li><li>Revisions</li><li>Delivered</li></ol>
+<h2 style="margin-top:2.5rem">Notifications</h2><ul class="ticks"><li>Sample: your quotation is ready for review.</li><li>Sample: a draft was uploaded to project BSI-SAMPLE-002.</li></ul>
+</div></section></div>
+<!-- STAFF PORTAL (preview) -->
+<div class="view" id="v-staff">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Staff portal · Preview</span><h1>Operations overview</h1></div></section>
+<section><div class="wrap"><div id="st-live"></div><div class="note"><b>Sample data.</b> Live client briefs appear here for signed-in Brightstar staff (Editors).</div>
+<div class="grid"><div class="card"><div class="n">3</div><p>New briefs</p></div><div class="card"><div class="n">2</div><p>Quotations awaiting approval</p></div><div class="card"><div class="n">4</div><p>Projects in production</p></div><div class="card"><div class="n">1</div><p>Invoices overdue</p></div></div>
+<div class="row"><a class="btn btn-p" href="#quotation">Create quotation</a><a class="btn btn-s" style="color:var(--text)" href="#invoice">Create invoice</a></div>
+<h2 style="margin-top:2.5rem">Brief queue</h2><div class="tw"><table><tr><th>Reference</th><th>Service</th><th>Owner</th><th>Status</th></tr><tr><td>BSI-SAMPLE-003</td><td>Photography</td><td>Unassigned</td><td><span class="pill">Brief Received</span></td></tr><tr><td>BSI-SAMPLE-004</td><td>Printing</td><td>Operations</td><td><span class="pill">Clarification Requested</span></td></tr></table></div>
+<h2>Proposed roles and access</h2><div class="tw"><table><tr><th>Role</th><th>Typical access</th></tr><tr><td>Super Administrator</td><td>Everything, including roles and settings</td></tr><tr><td>Operations Manager</td><td>Briefs, projects, tasks, clients</td></tr><tr><td>Finance Manager</td><td>Quotations, invoices, payments, reports</td></tr><tr><td>Creative Team Member</td><td>Assigned projects and files</td></tr><tr><td>Academy Manager</td><td>Courses, students, assessments</td></tr><tr><td>Customer Support</td><td>Enquiries and client messages</td></tr></table></div>
+</div></section></div>
+<!-- QUOTATION / INVOICE TEMPLATE -->
+<div class="view" id="v-doc">
+<section class="dark page-h"><div class="wrap"><span class="eyebrow">Staff tool · Template</span><h1 id="dt">Quotation</h1></div></section>
+<section><div class="wrap">
+<div class="row noprint" style="margin:0 0 1.2rem"><a class="btn btn-s" style="color:var(--text)" href="#quotation">Quotation</a><a class="btn btn-s" style="color:var(--text)" href="#invoice">Invoice</a><button class="btn btn-p" id="ld" type="button">Load sample figures</button><button class="btn btn-s" style="color:var(--text)" id="pr" type="button">Print / Save PDF</button><a class="btn btn-s" style="color:var(--text)" id="dm" href="#">Email draft</a><select id="dsel" aria-label="Client" style="display:none;width:auto"></select><button class="btn btn-p" id="dsend" type="button" style="display:none">Send to client</button><span id="dmsg" role="status"></span></div>
+<div class="doc" id="doc">
+<div class="dh"><div><span class="dtl" id="dn">QUOTATION</span><br><b>Brightstar Incorporations</b><br>brightstar1604@gmail.com</div><div style="text-align:right">Ref: <i>assigned when issued</i><br>Date <input type="date" id="dd" aria-label="Date"><br><span id="dvl">Valid until</span> <input type="date" id="dv" aria-label="Valid until or due date"></div></div>
+<p><b>Prepared for</b><br><input id="dc" placeholder="Client name" aria-label="Client name"><br><input id="dce" type="email" placeholder="Client email" aria-label="Client email"><br><input id="dp" placeholder="Project title" aria-label="Project title" style="width:100%"></p>
+<div class="tw"><table><thead><tr><th>Description</th><th>Qty</th><th>Unit price (₦)</th><th>Amount</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="tot"><div><span>Subtotal</span><b id="ts">₦0.00</b></div><div><span>VAT % <input id="tv" type="number" min="0" step="any" value="0" style="width:60px" aria-label="VAT percent"></span><b id="tx">₦0.00</b></div><div class="g"><span>Total</span><b id="tt">₦0.00</b></div><div class="inv"><span>Deposit received <input id="tdp" type="number" min="0" step="any" value="0" style="width:90px" aria-label="Deposit received"></span><b id="td">₦0.00</b></div><div class="inv g"><span>Balance due</span><b id="tb">₦0.00</b></div></div>
+<p><b>Payment structure</b> <select id="dps" aria-label="Payment structure" style="width:auto"><option value="split">60% deposit + 40% before final delivery</option><option value="full">Full payment upfront</option></select> · Valid for <input id="dvd" type="number" min="1" style="width:55px" aria-label="Validity in days"> days · Revision rounds <input id="drv" type="number" min="0" style="width:45px" aria-label="Revision rounds"></p><p id="dsum"></p><p><b>Terms</b><br><textarea id="dtm" aria-label="Terms" style="width:100%"></textarea></p>
+<p class="inv"><b>Payment</b><br>Online payment via Paystack or Flutterwave once configured. Bank details to be supplied.</p>
+<p style="font-size:.82rem;color:#566070">All prices are entered by authorised staff. None are preset.</p>
+</div></div></section></div>
+</main>
+
+<footer><div class="wrap">
+<div class="grid">
+<div><h3>BRIGHTSTAR INCORPORATIONS</h3><p>We Design. We Create. We Brand. We Print. We Empower.</p></div>
+<div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#academy">Academy</a></li><li><a href="#learn">My Learning</a></li><li><a href="#contact">Contact</a></li><li><a href="#login">Client Login</a></li><li><a href="#staff">Staff Portal</a></li></ul></div>
+<div><h3>Services</h3><ul id="fsvc"></ul></div>
+<div><h3>Contact</h3><p id="fcon"></p></div>
+</div>
+<div class="fine">© Brightstar Incorporations. Privacy policy and terms will be published here once the business supplies them.</div>
+</div></footer>
+
+<script>
+// Business-configurable details. Leave blank until supplied; nothing is invented.
+var CONFIG={email:"brightstar1604@gmail.com",phone:"07066129764",address:"",social:[]};
+var SV=[
+{k:"graphic-design",n:"Graphic Design",d:"Visual communication that is clear, polished and on brand.",x:["Flyers, posters and social media graphics","Brochures and marketing materials","Print-ready and digital files"],f:[["Design type","text"],["Dimensions","text"],["Platform or use","text"],["Required file formats","text"]]},
+{k:"branding",n:"Branding & Visual Identity",d:"Identities that express who you are and what you stand for.",x:["Logo and visual identity","Colour and typography direction","Brand assets and guidelines"],f:[["Business background","text"],["Target audience","text"],["Existing identity (if any)","text"],["Brand personality","text"]]},
+{k:"photography",n:"Photography",d:"Image production for people, products and events.",x:["Product and brand photography","Event and portrait coverage","Edited, delivery-ready images"],f:[["Shoot type","text"],["Location","text"],["Shoot date","date"],["Subjects or products","text"]]},
+{k:"video",n:"Video Production & Editing",d:"Video that tells your story, from concept to final cut.",x:["Filming and production","Editing and finishing","Versions for your channels"],f:[["Video type","text"],["Objective","text"],["Expected duration","text"],["Script or concept ready?","text"]]},
+{k:"printing",n:"Printing & Publishing",d:"Print production and publishing handled end to end.",x:["Business and marketing print","Books and publications","Finishing and delivery"],f:[["Item type","text"],["Quantity","number"],["Size and dimensions","text"],["Artwork ready?","text"]]},
+{k:"training",n:"Training & Creative Education",d:"Learn creative skills with Brightstar and Brightstar Academy.",x:["Graphic design teaching","Beginner to advanced learning","Academy courses"],f:[["Learning goal","text"],["Experience level","text"],["Preferred format","text"],["Course of interest","text"]]}];
+var CATS=["Graphic Design","Branding","Photography","Video","Printing"];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+$("svc-cards").innerHTML=SV.map(function(s,i){return '<a class="card" href="#services" style="text-decoration:none"><div class="n">0'+(i+1)+'</div><h3>'+s.n+'</h3><p>'+s.d+'</p></a>'}).join("");
+$("svc-detail").innerHTML=SV.map(function(s){return '<article class="card"><h3>'+s.n+'</h3><p>'+s.d+'</p><ul class="ticks">'+s.x.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul><div class="row" style="margin-top:1rem"><a class="btn btn-p" href="#start" data-svc="'+esc(s.n)+'">Enquire</a></div></article>'}).join("");
+$("fsvc").innerHTML=SV.map(function(s){return '<li><a href="#services">'+s.n+'</a></li>'}).join("");
+$("bs").innerHTML='<option value="">Select a service</option>'+SV.map(function(s){return '<option>'+esc(s.n)+'</option>'}).join("")+'<option>Not sure yet</option>';
+
+// ---- Editable portfolio: portfolio.json (published data) + uploaded media (assets)
+window.GAL=window.GAL||[];var PF=[],PFE=false,EDIT=null;
+function pfOk(u){return /^(\/_blob\/|https:\/\/)/.test(u||'')}
+document.head.insertAdjacentHTML('beforeend','<style>.pfc{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}.pft{display:block;aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:10px;margin-bottom:1rem;background:var(--royal)}#pfd{max-width:min(860px,94vw);width:100%;border:0;border-radius:16px;padding:1.5rem;background:var(--bg);color:var(--text)}#pfd::backdrop{background:#071B35cc}</style>');
+document.body.insertAdjacentHTML('beforeend','<dialog id="pfd" aria-label="Project details"></dialog>');
+$('pfd').addEventListener('click',function(e){if(e.target===this)this.close()});$('pfd').addEventListener('close',function(){this.innerHTML=''});
+function cardsHtml(cur){var L=PF.filter(function(p){return cur==='All'||p.cat===cur});
+ if(!PF.length)return CATS.filter(function(c){return cur==='All'||c===cur}).map(function(c){return '<div class="card"><div class="ph">Placeholder<br>Project image to be supplied</div><h3>'+c+' project</h3><span class="tag">PLACEHOLDER: not real work</span></div>'}).join('');
+ if(!L.length)return '<p class="lead">No projects in this category yet.</p>';
+ return L.map(function(p){var t=pfOk(p.cover)?'<img class="pft" loading="lazy" alt="" src="'+esc(p.cover)+'">':(pfOk(p.video)?'<video class="pft" muted playsinline preload="metadata" src="'+esc(p.video)+'#t=0.5"></video>':'<div class="ph">No preview</div>');
+  return '<button type="button" class="card pfc" data-id="'+esc(p.id)+'">'+t+'<h3>'+esc(p.title)+'</h3><span class="tag">'+esc(p.cat)+(p.video?' · ▶ Video':'')+'</span></button>'}).join('')}
+function openP(id){var p=PF.filter(function(x){return x.id===id})[0];if(!p)return;
+ var m=pfOk(p.video)?'<video controls playsinline preload="metadata" '+(pfOk(p.cover)?'poster="'+esc(p.cover)+'" ':'')+'src="'+esc(p.video)+'" style="width:100%;border-radius:10px;background:#000"></video>':(pfOk(p.cover)?'<img src="'+esc(p.cover)+'" alt="'+esc(p.title)+'" style="width:100%;border-radius:10px">':'');
+ $('pfd').innerHTML='<button class="btn btn-s" id="pfx" type="button" style="color:var(--text);float:right;padding:.4rem 1rem">Close</button><span class="eyebrow">'+esc(p.cat)+'</span><h2>'+esc(p.title)+'</h2>'+m+'<p class="lead" style="margin:1rem 0">'+esc(p.desc||'')+'</p>'+(/^https:\/\//i.test(p.link||'')?'<a class="btn btn-p" href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer">View full project ↗</a>':'');
+ $('pfx').onclick=function(){$('pfd').close()};$('pfd').showModal()}
+function pfEd(){var el=$('pf-ed');if(!PFE){el.innerHTML='';return}var e=(EDIT&&PF.filter(function(x){return x.id===EDIT})[0])||{};
+ el.innerHTML='<div class="card" style="margin-bottom:1.5rem"><h3>Manage portfolio (editors only)</h3><div class="form"><div class="two"><div><label for="pt">Title</label><input id="pt" value="'+esc(e.title||'')+'"></div><div><label for="pc">Category</label><select id="pc">'+CATS.map(function(c){return '<option'+(c===e.cat?' selected':'')+'>'+c+'</option>'}).join('')+'</select></div></div><label for="pd">Description</label><textarea id="pd">'+esc(e.desc||'')+'</textarea><label for="pl">External link to the full project (optional)</label><input id="pl" placeholder="https://" value="'+esc(e.link||'')+'"><div class="two"><div><label for="pi">Cover image'+(e.cover?' (empty keeps current)':'')+'</label><input id="pi" type="file" accept="image/*"></div><div><label for="pv">Video, mp4 or webm, up to 20 MB'+(e.video?' (empty keeps current)':'')+'</label><input id="pv" type="file" accept="video/mp4,video/webm"></div></div></div><div class="row"><button class="btn btn-p" id="psv" type="button">'+(EDIT?'Update':'Add')+' project</button>'+(EDIT?'<button class="btn btn-s" id="pcl" type="button" style="color:var(--text)">Cancel</button>':'')+'<button class="btn btn-s" id="pcp" type="button" style="color:var(--text)">Copy portfolio data</button><span id="pmsg" role="status"></span></div>'+(PF.length?'<ul class="ticks">'+PF.map(function(p){return '<li>'+esc(p.title)+' <button class="chip pe" type="button" data-id="'+esc(p.id)+'">Edit</button> <button class="chip pdl" type="button" data-id="'+esc(p.id)+'">Delete</button></li>'}).join('')+'</ul>':'')+'</div>'}
+async function pfCommit(msg){var note;try{var a=await claude.use('artifact');if(!a)throw {code:'none'};await a.publish({'portfolio.json':{content:JSON.stringify({items:PF}),contentType:'application/json'}});note=msg}
+ catch(e){note=(e&&e.code==='capability_disabled')?'Shown on this screen only: saving is unavailable while the page is shared publicly. Use Copy portfolio data and send it to Claude to publish.':(e&&e.code==='not_writer')?'You need Editor access to save.':'Could not save. Changes are on screen only; use Copy portfolio data as a backup.'}
+ EDIT=null;GAL.forEach(function(f){f()});pfEd();$('pmsg').textContent=note}
+async function pfSave(){var m=$('pmsg'),t=$('pt').value.trim();if(!t){m.textContent='Add a title.';return}
+ var l=$('pl').value.trim();if(l&&!/^https?:\/\//i.test(l))l='https://'+l;if(l&&!/^https:\/\//i.test(l)){m.textContent='Use a secure https link.';return}
+ var fi=$('pi').files[0],fv=$('pv').files[0];if(fv&&fv.size>20*1048576){m.textContent='That video is over 20 MB. Please compress it first.';return}
+ $('psv').disabled=true;m.textContent='Uploading…';
+ try{var as=await claude.use('assets'),old=EDIT&&PF.filter(function(x){return x.id===EDIT})[0],cov=old?old.cover:'',vid=old?old.video:'';
+  if(fi)cov='/_blob/'+(await as.upload(fi)).id;if(fv)vid='/_blob/'+(await as.upload(fv)).id;
+  var p={id:old?old.id:'p'+Date.now().toString(36),title:t,cat:$('pc').value,desc:$('pd').value.trim(),link:l,cover:cov,video:vid};
+  PF=old?PF.map(function(x){return x.id===p.id?p:x}):PF.concat([p]);await pfCommit('Saved ✓')}
+ catch(e){$('psv').disabled=false;m.textContent='Upload failed. Check the file type and size, then try again.'}}
+document.addEventListener('click',function(ev){var b=ev.target.closest('.pfc,.pe,.pdl,#psv,#pcl,#pcp');if(!b)return;
+ if(b.classList.contains('pfc'))openP(b.dataset.id);
+ else if(b.classList.contains('pe')){EDIT=b.dataset.id;pfEd();$('pf-ed').scrollIntoView({behavior:'smooth'})}
+ else if(b.classList.contains('pdl')){if(confirm('Delete this project?')){PF=PF.filter(function(x){return x.id!==b.dataset.id});pfCommit('Deleted.')}}
+ else if(b.id==='pcl'){EDIT=null;pfEd()}
+ else if(b.id==='pcp'){var s=JSON.stringify({items:PF});(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){$('pmsg').textContent='Copied.'},function(){$('pmsg').textContent='Copy failed.'})}
+ else if(b.id==='psv')pfSave()});
+async function pfLoad(){try{var r=await fetch('portfolio.json',{cache:'no-store'});if(r.ok){var d=await r.json();if(Array.isArray(d.items))PF=d.items}}catch(e){}
+ GAL.forEach(function(f){f()});pfEd();[].forEach.call(document.querySelectorAll('.note'),function(n){if(PF.length&&/^Placeholders:/.test(n.textContent))n.style.display='none'})}
+(async function(){try{if(window.claude&&claude.use){var u=await claude.use('user'),as=await claude.use('assets');PFE=!!(u&&u.canEdit()&&as)}}catch(e){}pfLoad()})();
+function gallery(fid,pid){
+ var cur="All";window.GAL=window.GAL||[];GAL.push(function(){draw()});
+ function draw(){
+  $(fid).innerHTML=["All"].concat(CATS).map(function(c){return '<button class="chip" aria-pressed="'+(c===cur)+'">'+c+'</button>'}).join("");
+  [].forEach.call($(fid).children,function(b){b.onclick=function(){cur=b.textContent;draw()}});
+  $(pid).innerHTML=cardsHtml(cur);
+ }
+ draw();
+}
+gallery("filters","proj");gallery("filters2","proj2");
+
+var hasEmail=!!CONFIG.email;
+var infoTxt=hasEmail?"":"Brightstar’s contact details haven’t been configured yet, so submissions can’t be sent from this page. You can copy the summary and send it to Brightstar directly.";
+$("cinfo").textContent=infoTxt||"We’ll reply by email.";$("binfo").textContent=infoTxt||"We’ll review your brief and get back to you.";
+$("fcon").textContent=[CONFIG.email,CONFIG.phone,CONFIG.address].filter(Boolean).join(" · ")||"Contact details to be added by Brightstar.";
+
+function setErr(id,msg){$("e-"+id).textContent=msg||"";var el=$(id);if(el)el.setAttribute("aria-invalid",msg?"true":"false");return !msg}
+function ok(id,test,msg){var el=$(id),v=el.type==="checkbox"?el.checked:el.value.trim();return setErr(id,test(v)?"":msg)}
+var req=function(v){return !!v},mail=function(v){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)};
+function result(out,text,subject){
+ var h='<div class="note"><b>Review your details</b>, then copy them.</div><pre>'+esc(text)+'</pre><div class="row"><button class="btn btn-p" id="cp">Copy summary</button>';
+ if(hasEmail)h+='<a class="btn btn-s" style="color:var(--text)" href="mailto:'+CONFIG.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(text)+'">Open in email</a>';
+ if(out==="bout")h+='<button class="btn btn-p" id="sb" type="button">Submit to Brightstar</button>';$(out).innerHTML=h+'</div>';if(out==="bout")wireSubmit();
+ $("cp").onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(function(){$("cp").textContent="Copied ✓"},function(){$("cp").textContent="Select the text above to copy"})};
+ $(out).scrollIntoView({behavior:"smooth"});
+}
+$("cf").onsubmit=function(e){e.preventDefault();
+ var a=[ok("cn",req,"Please enter your name."),ok("ce",mail,"Please enter a valid email."),ok("cm",req,"Please write a message.")];
+ if(a.every(Boolean))result("cout","Name: "+$("cn").value+"\nEmail: "+$("ce").value+"\n\n"+$("cm").value,"Enquiry from "+$("cn").value)};
+$("bs").onchange=function(){var s=SV.filter(function(x){return x.n===$("bs").value})[0];
+ $("dyn").innerHTML=s?'<h3 style="margin-top:1.6rem">'+s.n+' details</h3>'+s.f.map(function(f,i){return '<label for="d'+i+'">'+f[0]+'</label><input id="d'+i+'" type="'+f[1]+'" data-l="'+f[0]+'">'}).join(""):""};
+$("bf").onsubmit=function(e){e.preventDefault();
+ var a=[ok("bn",req,"Please enter your name."),ok("be",mail,"Please enter a valid email."),ok("bs",req,"Please choose a service."),ok("bt",req,"Please add a project title."),ok("bd",req,"Please describe your project."),ok("bc",req,"Consent is required to continue.")];
+ if(!a.every(Boolean)){var f=document.querySelector('[aria-invalid="true"]');if(f)f.focus();return}
+ var t="NEW PROJECT BRIEF\nService: "+$("bs").value+"\nTitle: "+$("bt").value+"\nName: "+$("bn").value+"\nEmail: "+$("be").value+"\nPhone: "+$("bp").value+"\nOrganisation: "+$("bo").value+"\nDeadline: "+$("bdl").value+"\nBudget range: "+$("bb").value+"\n";
+ [].forEach.call(document.querySelectorAll("#dyn input"),function(i){t+=i.dataset.l+": "+i.value+"\n"});
+ LB={service:$("bs").value,title:$("bt").value,name:$("bn").value,email:$("be").value,text:t+"\nDescription:\n"+$("bd").value};result("bout",t+"\nDescription:\n"+$("bd").value,"Project brief: "+$("bt").value)};
+
+var MODS=[["Introduction","About the tutor and course; what graphic design is; its importance; career opportunities"],["Design Fundamentals","Elements and principles of design; colour theory; typography"],["Design Tools","Installing Photoshop; workspace; essential tools; fonts and plugins"],["Design Process","Brief, inspiration, research, framework, tools, delivery and feedback"],["Practical Projects","Promotional and church event flyers; social media design; logo design; photo editing"],["Professional Practice","File formats; print vs digital; mockups; delivery; client feedback"],["AI Integration","AI for designers; prompt engineering; research; AI + Photoshop workflow; ethical use"],["Monetizing Your Skill","Portfolio; pricing your work; client communication; social marketing; freelancing platforms"]];
+$("mods").innerHTML=MODS.map(function(m,i){return '<div class="card"><div class="n">0'+(i+1)+'</div><h3>'+m[0]+'</h3><p>'+m[1]+'</p></div>'}).join("");
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+function reveal(){[].forEach.call(document.querySelectorAll(".view.on .card,.view.on h2"),function(el){if(el.classList.contains("rv"))return;el.classList.add("rv");io?io.observe(el):el.classList.add("in")})}
+function money(n){return "₦"+(n||0).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2})}
+$("rows").innerHTML=[0,1,2,3].map(function(i){return '<tr><td><input id="rd'+i+'" aria-label="Description" placeholder="Item description"></td><td><input id="rq'+i+'" type="number" min="0" value="1" aria-label="Quantity"></td><td><input id="rp'+i+'" type="number" min="0" step="any" placeholder="0.00" aria-label="Unit price"></td><td id="ra'+i+'">₦0.00</td></tr>'}).join("");
+var dtype="quotation";
+function calc(){var s=0,t="";for(var i=0;i<4;i++){var a=(+$("rq"+i).value||0)*(+$("rp"+i).value||0);s+=a;$("ra"+i).textContent=money(a);if($("rd"+i).value)t+="- "+$("rd"+i).value+" x"+$("rq"+i).value+": "+money(a)+"\n"}
+ var x=s*(+$("tv").value||0)/100,T=s+x,d=+$("tdp").value||0;$("ts").textContent=money(s);$("tx").textContent=money(x);$("tt").textContent=money(T);$("td").textContent=money(d);$("tb").textContent=money(T-d);
+ var n=dtype==="quotation"?"Quotation":"Invoice";$("dm").href="mailto:"+($("dce").value||"")+"?subject="+encodeURIComponent(n+": "+($("dp").value||"Brightstar project"))+"&body="+encodeURIComponent("Hello "+$("dc").value+",\n\n"+t+"Total: "+money(T)+(dtype==="invoice"?"\nBalance due: "+money(T-d):"")+"\n\nBrightstar Incorporations")}
+function setDoc(t){dtype=t;var q=t==="quotation";$("dt").textContent=q?"Quotation":"Invoice";$("dn").textContent=q?"QUOTATION":"INVOICE";$("dvl").textContent=q?"Valid until":"Due date";[].forEach.call(document.querySelectorAll(".inv"),function(e){e.style.display=q?"none":""});if(!$("dd").value)$("dd").value=new Date().toISOString().slice(0,10);calc()}
+[].forEach.call(document.querySelectorAll("#doc input,#doc textarea"),function(e){e.addEventListener("input",calc)});
+$("pr").onclick=function(){window.print()};
+$("ld").onclick=function(){var S=[["Logo design (sample item)",1,50000],["Brand guidelines (sample item)",1,30000],["Business card artwork (sample item)",2,7500]];S.forEach(function(r,i){$("rd"+i).value=r[0];$("rq"+i).value=r[1];$("rp"+i).value=r[2]});$("dc").value="Sample Client";$("dp").value="Sample brand identity project";$("tdp").value=40000;$("doc").classList.add("wm");calc()};
+// ---- Live backend (Artifact db). Needs a signed-in viewer; otherwise the site works as before.
+var DB=null,UID=null,STAFF=false,MY=[],MYB=[],ALL=[],LB={};
+var STS=["Brief Received","Under Review","Clarification Requested","Quotation Sent","Approved","In Production","Delivered","Suspended","Archived"];
+function mkref(){return "BSI-"+new Date().getFullYear()+"-"+Date.now().toString(36).slice(-5).toUpperCase()}
+function liveOnly(id){var w=$(id).parentNode;[].forEach.call(w.children,function(c){if(c.id!==id)c.style.display="none"})}
+function wireSubmit(){var b=$("sb");b.onclick=async function(){
+ if(!DB){b.insertAdjacentHTML("afterend",'<p class="err">Online submission needs a Brightstar client account. Please use Copy or Open in email for now.</p>');return}
+ b.disabled=true;try{var r=DB.doc("briefs/"+UID),s=await r.get(),o=(s.exists&&s.data())||{items:[]},ref=mkref();
+ o.items=(o.items||[]).concat([{ref:ref,title:LB.title,service:LB.service,text:LB.text,status:"Brief Received",history:[{s:"Brief Received",t:Date.now()}]}]);o.name=LB.name;o.email=LB.email;await r.set(o);
+ $("bout").innerHTML='<div class="note"><b>Brief received.</b> Your reference is <b>'+ref+'</b>. Track it in the <a href="#client">client portal</a>.</div>'}
+ catch(e){b.disabled=false;b.insertAdjacentHTML("afterend",'<p class="err">Could not submit. Please use Copy or email instead.</p>')}}}
+function drawClient(){var h='<div class="note">Live records for your account.</div><h2>My briefs</h2>'+(MY.length?'<div class="tw"><table><tr><th>Reference</th><th>Project</th><th>Service</th><th>Status</th></tr>'+MY.map(function(b){return '<tr><td>'+esc(b.ref)+'</td><td>'+esc(b.title)+'</td><td>'+esc(b.service)+'</td><td><span class="pill">'+esc(b.status)+'</span></td></tr>'}).join("")+'</table></div>':'<p class="lead">No briefs yet. <a href="#start">Start a project</a>.</p>')+'<h2>Quotations and invoices</h2>'+(MYB.length?'<div class="tw"><table><tr><th>Reference</th><th>Type</th><th>Project</th><th>Total</th><th>Status</th></tr>'+MYB.map(function(d){return '<tr><td>'+esc(d.id)+'</td><td>'+esc(d.type)+'</td><td>'+esc(d.project||"")+'</td><td>'+money(d.total)+'</td><td><span class="pill">'+esc(d.status)+'</span></td></tr>'}).join("")+'</table></div>':'<p class="lead">None yet.</p>');$("cl-live").innerHTML=h+clientExtra();liveOnly("cl-live")}
+function drawStaff(){var h='<div class="note">Live client briefs. Status changes are saved and visible to the client.</div><h2>Brief queue</h2>'+(ALL.length?'<div class="tw"><table><tr><th>Reference</th><th>Client</th><th>Service</th><th>Project</th><th>Status</th></tr>'+ALL.map(function(b){return '<tr><td>'+esc(b.ref)+'</td><td>'+esc(b.name||"")+'<br><small>'+esc(b.email||"")+'</small></td><td>'+esc(b.service)+'</td><td>'+esc(b.title)+'</td><td><select class="st" data-u="'+esc(b.uid)+'" data-r="'+esc(b.ref)+'" aria-label="Status">'+STS.map(function(s){return '<option'+(s===b.status?' selected':'')+'>'+s+'</option>'}).join("")+'</select></td></tr>'}).join("")+'</table></div>':'<p class="lead">No briefs yet.</p>')+'<div class="row"><a class="btn btn-p" href="#quotation">Create quotation</a><a class="btn btn-s" style="color:var(--text)" href="#invoice">Create invoice</a></div>';$("st-live").innerHTML=h+staffExtra();liveOnly("st-live");
+ var seen={};$("dsel").innerHTML='<option value="">Choose client</option>'+ALL.filter(function(b){return !seen[b.uid]&&(seen[b.uid]=1)}).map(function(b){return '<option value="'+esc(b.uid)+'">'+esc(b.name||b.email||b.uid)+'</option>'}).join("")}
+function startLive(){
+ DB.doc("briefs/"+UID).onSnapshot(function(s){MY=(s.exists&&s.data().items)||[];drawClient()},function(){});
+ DB.doc("billing/"+UID).onSnapshot(function(s){MYB=(s.exists&&s.data().items)||[];drawClient()},function(){});
+ if(STAFF){$("dsel").style.display=$("dsend").style.display="";
+ DB.collection("briefs").onSnapshot(function(q){ALL=[];q.docs.forEach(function(d){var o=d.data()||{};(o.items||[]).forEach(function(i){ALL.push(Object.assign({uid:d.id,name:o.name,email:o.email},i))})});drawStaff()},function(){});
+ $("st-live").onchange=async function(e){var t=e.target;if(!t.classList.contains("st"))return;try{var r=DB.doc("briefs/"+t.dataset.u),o=(await r.get()).data();o.items.forEach(function(i){if(i.ref===t.dataset.r){i.status=t.value;(i.history=i.history||[]).push({s:t.value,t:Date.now(),why:t.value==="Suspended"?(prompt("Reason for suspension (recorded):")||"unspecified"):""})}});await r.set(o)}catch(x){}};
+ $("dsend").onclick=async function(){var u=$("dsel").value;if(!u){$("dmsg").textContent="Choose a client.";return}if($("doc").classList.contains("wm")){$("dmsg").textContent="Clear the sample figures first.";return}
+  var q=dtype==="quotation",lines=[],s=0;for(var i=0;i<4;i++){s+=(+$("rq"+i).value||0)*(+$("rp"+i).value||0);if($("rd"+i).value)lines.push({d:$("rd"+i).value,q:+$("rq"+i).value,p:+$("rp"+i).value})}
+  var T=s*(1+(+$("tv").value||0)/100),dp=+$("tdp").value||0;
+  try{var r=DB.doc("billing/"+u),g=await r.get(),o=(g.exists&&g.data())||{items:[]};o.items=(o.items||[]).concat([{id:mkref().replace("BSI-","BSI-"+(q?"Q":"INV")+"-"),type:q?"Quotation":"Invoice",project:$("dp").value,total:T,balance:q?null:T-dp,status:"Sent",date:$("dd").value,expiry:$("dv").value,ps:$("dps").value,dep:$("dps").value==="full"?T:T*SET.dep/100,rev:+$("drv").value,terms:$("dtm").value,lines:lines}]);await r.set(o);$("dmsg").textContent="Sent to client ✓"}catch(x){$("dmsg").textContent="Could not send."}}}}
+(async function(){try{if(!window.claude||!claude.use)return;var u=await claude.use("user"),d=await claude.use("db");if(!u||!d)return;DB=d;UID=await u.id();STAFF=u.canEdit();startLive();startLive2();startLive3()}catch(e){}})();
+// ---- Payment terms, approvals and verified payments
+var SET={valid:14,dep:60,rev:2,grace:3,fb:3,bank:'',acct:'',no:''},MYP=[],MYV=[],MYA=[],ALLP=[],ALLV=[];
+var okUrl=function(u){return /^(\/_blob\/|https:\/\/)/.test(u||'')};
+function sumv(){var s=0,i;for(i=0;i<4;i++)s+=(+$('rq'+i).value||0)*(+$('rp'+i).value||0);var T=s*(1+(+$('tv').value||0)/100),full=$('dps').value==='full',dp=full?T:T*SET.dep/100;
+ $('dsum').textContent='Total project cost '+money(T)+'. '+(full?'Full payment of '+money(T)+' due upfront.':'Deposit '+money(dp)+' ('+SET.dep+'%) to start work; balance '+money(T-dp)+' before final delivery.')+' Work begins once the initial payment is confirmed. Final files are released after full payment unless agreed in writing. Work outside the approved brief is charged separately.'}
+function exp(){if(dtype==='quotation'&&$('dd').value){var d=new Date($('dd').value);d.setDate(d.getDate()+(+$('dvd').value||SET.valid));$('dv').value=d.toISOString().slice(0,10)}}
+function applyDef(){if(!$('dvd').dataset.e)$('dvd').value=SET.valid;if(!$('drv').dataset.e)$('drv').value=SET.rev;$('dps').options[0].text=SET.dep+'% deposit + '+(100-SET.dep)+'% before final delivery';
+ if(!$('dtm').dataset.e)$('dtm').value='Includes '+$('drv').value+' rounds of revisions within the approved brief. New concepts, major changes in direction or extra deliverables are quoted and approved before work. Delays in client feedback may affect delivery dates.'}
+var _sd=setDoc;setDoc=function(t){_sd(t);applyDef();exp();sumv()};
+['dps','dvd','drv','dd','dtm'].forEach(function(i){['input','change'].forEach(function(ev){$(i).addEventListener(ev,function(){if(i==='dvd'||i==='drv'||i==='dtm')$(i).dataset.e=1;if(i!=='dtm'){applyDef();exp();sumv()}})})});
+$('doc').addEventListener('input',sumv);
+function payForm(id){return '<p><b>Paystack</b> and <b>Flutterwave</b>: not connected yet. Online payment needs secure server-side verification.</p><p><b>Bank transfer</b><br>'+(SET.bank&&SET.no?esc(SET.bank)+' · '+esc(SET.acct)+' · '+esc(SET.no):'Bank details have not been configured by Brightstar yet.')+'<br>Use <b>'+esc(id)+'</b> as your narration.</p><input class="pr" placeholder="Transaction reference" aria-label="Transaction reference"><input class="pa" type="number" min="0" step="any" placeholder="Amount paid (₦)" aria-label="Amount paid"><input class="pf" type="file" accept=".pdf,.jpg,.jpeg,.png" aria-label="Proof of payment"><div class="row"><button class="btn btn-s pay" style="color:var(--text)" type="button" data-i="'+esc(id)+'">Submit payment for verification</button></div><p class="err pm"></p>'}
+function clientExtra(){var h='<h2>Approvals and payments</h2>',today=new Date().toISOString().slice(0,10),sum=function(a){return a.reduce(function(x,y){return x+(+y.amt||0)},0)};
+ if(!MYB.length)return h+'<p class="lead">Nothing to approve or pay yet.</p>';
+ h+=MYB.map(function(d){var x='<div class="card" style="margin:.8rem 0"><h3>'+esc(d.type)+' '+esc(d.id)+'</h3><p>Total '+money(d.total)+(d.ps==='full'?' · full payment upfront':' · deposit '+money(d.dep||0)+', balance before final delivery')+(d.type==='Quotation'&&d.expiry?' · expires '+esc(d.expiry):'')+(d.rev!=null?' · '+esc(d.rev)+' revision rounds':'')+'</p>';
+  if(d.type==='Quotation'){var a=MYA.filter(function(z){return z.doc===d.id})[0];x+=a?'<p><span class="pill">Approved '+new Date(a.at).toLocaleString()+'</span></p>':(d.expiry&&d.expiry<today?'<p class="err">This quotation has expired. Please contact Brightstar for a review.</p>':'<p>'+esc(d.terms||'')+'</p><button class="btn btn-p ap" type="button" data-d="'+esc(d.id)+'">Approve quotation and accept terms</button>')}
+  else{var paid=sum(MYV.filter(function(z){return z.inv===d.id})),bal=d.total-paid;x+='<p>Verified payments '+money(paid)+' · <b>Balance '+money(bal)+'</b></p>'+(bal>0?payForm(d.id):'<p><span class="pill">Paid in full</span></p>')}
+  return x+'</div>'}).join('');
+ var pend=MYP.filter(function(p){return !MYV.some(function(v){return v.pid===p.id})});
+ if(pend.length)h+='<h3>Pending verification</h3><ul class="ticks">'+pend.map(function(p){return '<li>'+esc(p.inv)+': '+money(p.amt)+', ref '+esc(p.ref)+' (Pending Verification)</li>'}).join('')+'</ul>';
+ if(MYV.length)h+='<h3>Receipts</h3><ul class="ticks">'+MYV.map(function(v){return '<li>'+esc(v.rct)+': '+money(v.amt)+' for '+esc(v.inv)+', verified '+new Date(v.at).toLocaleDateString()+'</li>'}).join('')+'</ul>';
+ return h}
+function settingsForm(){var f=function(id,l,v,t){return '<div><label for="s-'+id+'">'+l+'</label><input id="s-'+id+'" type="'+(t||'number')+'" value="'+esc(v==null?'':v)+'"></div>'};
+ return '<h2 style="margin-top:2.5rem">Policy and payment settings</h2><div class="form"><div class="two">'+f('valid','Quotation validity (days)',SET.valid)+f('dep','Deposit %',SET.dep)+f('rev','Revision rounds',SET.rev)+f('grace','Payment grace (working days)',SET.grace)+f('fb','Client feedback window (days)',SET.fb)+f('bank','Bank name',SET.bank,'text')+f('acct','Account name',SET.acct,'text')+f('no','Account number',SET.no,'text')+'</div></div><div class="row"><button class="btn btn-p" id="sset" type="button">Save settings</button></div><p class="lead">Each quotation can override validity, revisions and payment structure.</p>'}
+function staffExtra(){var pend=ALLP.filter(function(p){return !ALLV.some(function(v){return v.pid===p.id})});
+ return '<h2 style="margin-top:2.5rem">Payments awaiting verification</h2>'+(pend.length?'<div class="tw"><table><tr><th>Invoice</th><th>Claimed</th><th>Reference</th><th>Proof</th><th></th></tr>'+pend.map(function(p){return '<tr><td>'+esc(p.inv)+'</td><td>'+money(p.amt)+'</td><td>'+esc(p.ref)+'</td><td>'+(okUrl(p.proof)?'<a href="'+esc(p.proof)+'" target="_blank" rel="noopener">View</a>':'None')+'</td><td><button class="btn btn-p vf" type="button" data-u="'+esc(p.uid)+'" data-p="'+esc(p.id)+'" data-i="'+esc(p.inv)+'" data-a="'+(+p.amt||0)+'">Confirm received</button></td></tr>'}).join('')+'</table></div><p class="lead">Confirm only after the money is in the Brightstar business account. A screenshot alone is not proof.</p>':'<p class="lead">None pending.</p>')+learnStaff()+settingsForm()}
+async function addTo(path,item){var r=DB.doc(path),g=await r.get(),o=(g.exists&&g.data())||{items:[]};o.items=(o.items||[]).concat([item]);await r.set(o)}
+function startLive2(){
+ var w=function(p,set){DB.doc(p+UID).onSnapshot(function(s){set((s.exists&&s.data().items)||[]);drawClient()},function(){})};
+ w('payments/',function(v){MYP=v});w('verified/',function(v){MYV=v});w('approvals/',function(v){MYA=v});
+ DB.doc('settings/main').onSnapshot(function(s){if(s.exists)Object.assign(SET,s.data());applyDef();sumv();if(STAFF)drawStaff();drawClient()},function(){});
+ $('cl-live').onclick=async function(e){var b=e.target,m;try{
+  if(b.classList.contains('ap')){var d=MYB.filter(function(x){return x.id===b.dataset.d})[0];if(!d||(d.expiry&&d.expiry<new Date().toISOString().slice(0,10)))return;b.disabled=true;await addTo('approvals/'+UID,{doc:d.id,at:Date.now(),uid:UID,total:d.total,terms:d.terms||'',expiry:d.expiry||''})}
+  else if(b.classList.contains('pay')){var c=b.closest('.card'),ref=c.querySelector('.pr').value.trim(),amt=+c.querySelector('.pa').value,f=c.querySelector('.pf').files[0];m=c.querySelector('.pm');
+   if(!ref||!(amt>0)){m.textContent='Enter the transaction reference and the amount paid.';return}
+   b.disabled=true;var proof='';if(f){var as=await claude.use('assets');if(as){proof=(await as.upload(f)).url}else m.textContent='Proof upload is unavailable, so only the reference is being submitted.'}
+   await addTo('payments/'+UID,{id:mkref().replace('BSI-','PAY-'),inv:b.dataset.i,ref:ref,amt:amt,proof:proof,at:Date.now(),status:'Pending Verification'})}
+ }catch(x){b.disabled=false;if(m)m.textContent='Could not submit. Please try again.'}};
+ if(STAFF){
+  DB.collection('payments').onSnapshot(function(q){ALLP=[];q.docs.forEach(function(d){((d.data()||{}).items||[]).forEach(function(i){ALLP.push(Object.assign({uid:d.id},i))})});drawStaff()},function(){});
+  DB.collection('verified').onSnapshot(function(q){ALLV=[];q.docs.forEach(function(d){((d.data()||{}).items||[]).forEach(function(i){ALLV.push(i)})});drawStaff()},function(){});
+  $('st-live').onclick=async function(e){var b=e.target;try{
+   if(b.classList.contains('vf')){var a=prompt('Amount actually received in the Brightstar account (₦):',b.dataset.a);if(a===null||!(+a>0))return;await addTo('verified/'+b.dataset.u,{pid:b.dataset.p,inv:b.dataset.i,amt:+a,at:Date.now(),by:UID,rct:mkref().replace('BSI-','RCT-')})}
+   else if(b.id==='sset'){await DB.doc('settings/main').set({valid:+$('s-valid').value||14,dep:Math.min(99,Math.max(1,+$('s-dep').value||60)),rev:+$('s-rev').value,grace:+$('s-grace').value,fb:+$('s-fb').value,bank:$('s-bank').value,acct:$('s-acct').value,no:$('s-no').value})}
+  }catch(x){}}}}
+// ---- Academy: editable courses (academy.json) with image, video and document uploads
+var AC=[],ACE=null,ACD={id:'masterclass',title:'Graphic Design Masterclass',summary:'A professional curriculum in eight modules, from fundamentals to monetising your skill.',instructor:'',duration:'',schedule:'',format:'',cert:'',fee:0,disc:0,cover:'',video:'',docs:[],mods:MODS.map(function(m){return m[0]+' | '+m[1]}).join('\n')};
+function acList(){return AC.length?AC:[ACD]}
+function priceTxt(c){if(c.free)return 'Free';var f=+c.fee||0,d=+c.disc||0;if(!(f>0))return 'To be confirmed';return d>0?money(f*(1-d/100))+' <s>'+money(f)+'</s> ('+d+'% off)':money(f)}
+function acPv(){var el=$('acpv');if(!el)return;var f=+$('ac-fee').value||0,d=+$('ac-disc').value||0;el.textContent=f>0?'Student pays '+money(f*(1-d/100))+(d>0?' after '+d+'% discount (saves '+money(f*d/100)+').':'.'):'No fee set, so it shows as "To be confirmed".'}
+function acEd(){if(!PFE)return '';var L=acList(),e=(ACE&&L.filter(function(x){return x.id===ACE})[0])||{};var f=function(id,l,v,t){return '<div><label for="ac-'+id+'">'+l+'</label><input id="ac-'+id+'" type="'+(t||'text')+'" value="'+esc(v==null?'':v)+'"></div>'};
+ return '<div class="card" style="margin-top:1.5rem"><h3>Manage Academy courses (editors only)</h3><div class="form"><div class="two">'+f('t','Course title',e.title)+f('instructor','Instructor',e.instructor)+f('duration','Duration',e.duration)+f('schedule','Schedule / start date',e.schedule)+f('format','Format (online / in-person)',e.format)+f('cert','Certificate details',e.cert)+f('fee','Course fee in ₦ (empty = not set)',e.fee||'','number')+f('disc','Discount % (optional)',e.disc||'','number')+'<div><label for="ac-free">Free course</label><input id="ac-free" type="checkbox" style="width:auto"'+(e.free?' checked':'')+'></div></div><p id="acpv" class="lead"></p><label for="ac-s">Summary</label><textarea id="ac-s">'+esc(e.summary||'')+'</textarea><label for="ac-m">Modules, one per line as Title | description</label><textarea id="ac-m" style="min-height:160px">'+esc(e.mods||'')+'</textarea><div class="two"><div><label for="ac-i">Cover image</label><input id="ac-i" type="file" accept="image/*"></div><div><label for="ac-v">Intro video (mp4/webm, up to 20 MB)</label><input id="ac-v" type="file" accept="video/mp4,video/webm"></div><div><label for="ac-d">Documents (PDF or text, up to 20 MB each)</label><input id="ac-d" type="file" accept=".pdf,.txt,.md,.csv" multiple></div></div></div><div class="row"><button class="btn btn-p" id="acsv" type="button">'+(ACE?'Update':'Add')+' course</button>'+(ACE?'<button class="btn btn-s" id="accl" type="button" style="color:var(--text)">Cancel</button>':'')+'<button class="btn btn-s" id="accp" type="button" style="color:var(--text)">Copy Academy data</button><span id="acm" role="status"></span></div><ul class="ticks">'+L.map(function(c){return '<li>'+esc(c.title)+' <button class="chip ace" type="button" data-id="'+esc(c.id)+'">Edit</button>'+(AC.length?' <button class="chip acdl" type="button" data-id="'+esc(c.id)+'">Delete</button>':'')+'</li>'}).join('')+'</ul></div>'}
+function acRender(){if(!$('ac'))return;
+ $('ac').innerHTML='<div class="grid">'+acList().map(function(c){var t=pfOk(c.cover)?'<img class="pft" loading="lazy" alt="" src="'+esc(c.cover)+'">':(pfOk(c.video)?'<video class="pft" muted playsinline preload="metadata" src="'+esc(c.video)+'#t=0.5"></video>':'');
+  return '<button type="button" class="card acc" data-id="'+esc(c.id)+'" style="font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%">'+t+'<h3>'+esc(c.title)+'</h3><p>'+esc(c.summary||'')+'</p><span class="tag">Fee: '+priceTxt(c)+'</span></button>'}).join('')+'</div>';var ed=$('ac-ed');if(ed)ed.innerHTML=acEd();acPv()}
+function openC(id){var c=acList().filter(function(x){return x.id===id})[0];if(!c)return;var tb=function(v){return v?esc(v):'To be confirmed'};
+ var m=pfOk(c.video)?'<video controls playsinline preload="metadata" '+(pfOk(c.cover)?'poster="'+esc(c.cover)+'" ':'')+'src="'+esc(c.video)+'" style="width:100%;border-radius:10px;background:#000"></video>':(pfOk(c.cover)?'<img src="'+esc(c.cover)+'" alt="'+esc(c.title)+'" style="width:100%;border-radius:10px">':'');
+ var facts=[['Instructor',c.instructor],['Duration',c.duration],['Schedule',c.schedule],['Format',c.format],['Certificate',c.cert]].map(function(f){return '<li><b>'+f[0]+':</b> '+tb(f[1])+'</li>'}).join('')+'<li><b>Fee:</b> '+priceTxt(c)+'</li>';
+ var mods=(c.mods||'').split('\n').filter(Boolean).map(function(l){var p=l.split('|');return '<li><b>'+esc((p[0]||'').trim())+'</b>'+(p[1]?': '+esc(p.slice(1).join('|').trim()):'')+'</li>'}).join('');
+ var docs=(c.docs||[]).filter(function(d){return pfOk(d.u)}).map(function(d){return '<li><a href="'+esc(d.u)+'" target="_blank" rel="noopener">'+esc(d.n)+'</a></li>'}).join('');
+ $('pfd').innerHTML='<button class="btn btn-s" id="pfx" type="button" style="color:var(--text);float:right;padding:.4rem 1rem">Close</button><span class="eyebrow">Brightstar Academy</span><h2>'+esc(c.title)+'</h2>'+m+'<p class="lead" style="margin:1rem 0">'+esc(c.summary||'')+'</p><ul class="ticks">'+facts+'</ul>'+(mods?'<h3>Curriculum</h3><ul class="ticks">'+mods+'</ul>':'')+(docs?'<h3>Course documents</h3><ul class="ticks">'+docs+'</ul>':'')+'<p id="enm" role="status"></p><button class="btn btn-p enrol" type="button" data-id="'+esc(c.id)+'">Enrol now</button> <a class="btn btn-s" style="color:var(--text)" id="acq" href="#start" data-svc="Training & Creative Education">Enquire about this course</a>';
+ $('pfx').onclick=function(){$('pfd').close()};$('acq').onclick=function(){$('pfd').close()};$('pfd').showModal()}
+async function acCommit(msg){var note;try{var a=await claude.use('artifact');if(!a)throw {code:'none'};await a.publish({'academy.json':{content:JSON.stringify({items:AC}),contentType:'application/json'}});note=msg}
+ catch(e){note=(e&&e.code==='capability_disabled')?'Shown on this screen only: saving is unavailable while the page is shared publicly. Use Copy Academy data and send it to Claude to publish.':(e&&e.code==='not_writer')?'You need Editor access to save.':'Could not save. Changes are on screen only; use Copy Academy data as a backup.'}
+ ACE=null;acRender();$('acm').textContent=note}
+async function acSave(){var m=$('acm'),t=$('ac-t').value.trim();if(!t){m.textContent='Add a course title.';return}
+ var fi=$('ac-i').files[0],fv=$('ac-v').files[0],fd=[].slice.call($('ac-d').files);if([fi,fv].concat(fd).some(function(f){return f&&f.size>20*1048576})){m.textContent='A file is over 20 MB. Please compress it first.';return}
+ $('acsv').disabled=true;m.textContent='Uploading…';
+ try{var as=await claude.use('assets'),L=acList(),old=ACE&&L.filter(function(x){return x.id===ACE})[0],cov=old?old.cover:'',vid=old?old.video:'',docs=old?(old.docs||[]).slice():[];
+  if(fi)cov='/_blob/'+(await as.upload(fi)).id;if(fv)vid='/_blob/'+(await as.upload(fv)).id;
+  for(var i=0;i<fd.length;i++)docs.push({n:fd[i].name,u:'/_blob/'+(await as.upload(fd[i])).id});
+  var c={id:old?old.id:'c'+Date.now().toString(36),title:t,summary:$('ac-s').value.trim(),instructor:$('ac-instructor').value.trim(),duration:$('ac-duration').value.trim(),schedule:$('ac-schedule').value.trim(),format:$('ac-format').value.trim(),cert:$('ac-cert').value.trim(),fee:Math.max(0,+$('ac-fee').value||0),free:$('ac-free').checked,disc:Math.min(100,Math.max(0,+$('ac-disc').value||0)),mods:$('ac-m').value,cover:cov,video:vid,docs:docs};
+  AC=old?L.map(function(x){return x.id===c.id?c:x}):L.concat([c]);await acCommit('Saved ✓')}
+ catch(e){$('acsv').disabled=false;m.textContent='Upload failed. Check the file types and sizes, then try again.'}}
+document.addEventListener('input',function(e){if(e.target.id==='ac-fee'||e.target.id==='ac-disc')acPv()});
+document.addEventListener('click',function(ev){var b=ev.target.closest('.acc,.ace,.acdl,#acsv,#accl,#accp');if(!b)return;
+ if(b.classList.contains('acc'))openC(b.dataset.id);
+ else if(b.classList.contains('ace')){ACE=b.dataset.id;acRender();$('ac-ed').scrollIntoView({behavior:'smooth'})}
+ else if(b.classList.contains('acdl')){if(confirm('Delete this course?')){AC=AC.filter(function(x){return x.id!==b.dataset.id});acCommit('Deleted.')}}
+ else if(b.id==='accl'){ACE=null;acRender()}
+ else if(b.id==='accp'){var s=JSON.stringify({items:AC.length?AC:[ACD]});(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){$('acm').textContent='Copied.'},function(){$('acm').textContent='Copy failed.'})}
+ else if(b.id==='acsv')acSave()});
+GAL.push(acRender);acRender();
+(async function(){try{var r=await fetch('academy.json',{cache:'no-store'});if(r.ok){var d=await r.json();if(Array.isArray(d.items))AC=d.items}}catch(e){}acRender()})();
+// ---- Learning portal (enrolment, lessons, progress, assignments, certificates)
+var LS={},ENR=[],ACC=[],PRG={done:{},subs:[]},CRT=[],ENRALL=[],PRGALL={},ACCALL=[],ALLC=[],CUR=null,LES=null,LC=null;
+$('main').insertAdjacentHTML('beforeend','<div class="view" id="v-learn"><section class="dark page-h"><div class="wrap"><span class="eyebrow">Brightstar Academy</span><h1>My Learning</h1></div></section><section><div class="wrap"><div id="ln"></div></div></section></div>');
+$('v-portfolio').querySelectorAll('.wrap')[1].insertAdjacentHTML('afterbegin','<div id="pf-ed"></div>');$('ac').insertAdjacentHTML('afterend','<div id="ac-ed"></div>');
+document.head.insertAdjacentHTML('beforeend','<style>@media print{body>*:not(#pfd){display:none!important}#pfd{position:static;box-shadow:none}}.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:.6rem 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--orange))}.lg{display:grid;gap:1.2rem;grid-template-columns:minmax(200px,260px) 1fr}@media(max-width:760px){.lg{grid-template-columns:1fr}}.ll{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;margin-bottom:.5rem;cursor:pointer}.ll.on{border-color:var(--gold)}</style>');
+function canOpen(c){return !!c.free||ACC.some(function(a){return a.cid===c.id})}
+function pct(c,done){var n=(LS[c.id]||[]).length;return n?Math.round(100*((done||[]).length)/n):0}
+function savePrg(){return DB.doc('progress/'+UID).set({done:PRG.done,subs:PRG.subs})}
+function player(c){var L=LS[c.id]||[],dn=PRG.done[c.id]||[];if(!LES||!L.some(function(l){return l.id===LES}))LES=L.length?L[0].id:null;var l=L.filter(function(x){return x.id===LES})[0];
+ var side=L.map(function(x,i){return '<button class="ll ls'+(x.id===LES?' on':'')+'" type="button" data-id="'+esc(x.id)+'">'+(dn.indexOf(x.id)>-1?'✓ ':'')+(i+1)+'. '+esc(x.title)+'</button>'}).join('');
+ var body='<p class="lead">No lessons have been added yet.</p>';
+ if(l){var u=pfOk(l.url)?l.url:'';body='<h3>'+esc(l.title)+'</h3>'+(l.kind==='video'&&u?'<video controls playsinline preload="metadata" src="'+esc(u)+'" style="width:100%;border-radius:10px;background:#000"></video>':'')+(l.kind==='doc'&&u?'<p><a class="btn btn-s" style="color:var(--text)" href="'+esc(u)+'" target="_blank" rel="noopener">Open resource</a></p>':'')+(l.body?'<p style="white-space:pre-wrap">'+esc(l.body)+'</p>':'');
+  if(l.kind==='assignment'){var s=PRG.subs.filter(function(z){return z.cid===c.id&&z.lid===l.id}).pop();body+=(s?'<p><span class="pill">Submitted '+new Date(s.at).toLocaleDateString()+'</span></p>':'')+'<label for="as-t">Your answer</label><textarea id="as-t">'+esc(s?s.text:'')+'</textarea><label for="as-f">Attach a file (PDF or image, optional)</label><input id="as-f" type="file" accept=".pdf,image/*"><div class="row"><button class="btn btn-p asub" type="button">Submit assignment</button></div><p class="err" id="as-m"></p>'}
+  body+='<div class="row"><button class="btn btn-s ldone" type="button" style="color:var(--text)" data-id="'+esc(l.id)+'">'+(dn.indexOf(l.id)>-1?'Marked complete ✓ (undo)':'Mark as complete')+'</button></div>'}
+ var p=pct(c,dn);return '<button class="btn btn-s lback" type="button" style="color:var(--text)">← My courses</button><h2 style="margin-top:1.2rem">'+esc(c.title)+'</h2><div class="bar"><i style="width:'+p+'%"></i></div><p>'+p+'% complete</p><div class="lg"><div>'+side+'</div><div>'+body+'</div></div>'}
+function drawLearn(){var el=$('ln');if(!el)return;
+ if(!DB){el.innerHTML='<div class="note">Learning needs a signed-in Brightstar student account. Ask Brightstar to invite you, then reopen this page.</div>';return}
+ var c=CUR&&acList().filter(function(x){return x.id===CUR})[0];if(c){el.innerHTML=player(c);return}
+ var mine=acList().filter(function(x){return canOpen(x)||ENR.some(function(e){return e.cid===x.id})});
+ el.innerHTML='<h2>My courses</h2>'+(mine.length?'<div class="grid">'+mine.map(function(x){var p=pct(x,PRG.done[x.id]);return '<div class="card"><h3>'+esc(x.title)+'</h3><div class="bar"><i style="width:'+p+'%"></i></div><p>'+p+'% complete</p>'+(canOpen(x)?'<button class="btn btn-p lo" type="button" data-id="'+esc(x.id)+'">Open course</button>':'<span class="pill">Awaiting confirmation</span>')+'</div>'}).join('')+'</div>':'<p class="lead">You have not enrolled yet. Open a course in the <a href="#academy">Academy</a> and press Enrol now.</p>')+'<h2 style="margin-top:2.5rem">Certificates</h2>'+(CRT.length?'<ul class="ticks">'+CRT.map(function(r){return '<li>'+esc(r.title)+' ('+esc(r.no)+') <button class="chip cprint" type="button" data-n="'+esc(r.no)+'">View / print</button></li>'}).join('')+'</ul>':'<p class="lead">Certificates are issued by Brightstar after you complete a course.</p>')}
+function learnStaff(){var L=acList(),cid=(LC&&L.some(function(c){return c.id===LC}))?LC:L[0].id,ls=LS[cid]||[];
+ var o='<h2 style="margin-top:2.5rem">Learning: lessons</h2><div class="form"><label for="lc">Course</label><select id="lc">'+L.map(function(c){return '<option value="'+esc(c.id)+'"'+(c.id===cid?' selected':'')+'>'+esc(c.title)+'</option>'}).join('')+'</select><div class="two"><div><label for="lt">Lesson title</label><input id="lt"></div><div><label for="lk">Type</label><select id="lk"><option value="video">Video</option><option value="doc">Document / resource</option><option value="text">Text</option><option value="assignment">Assignment</option></select></div></div><label for="lb">Lesson text or instructions</label><textarea id="lb"></textarea><label for="lf">File (video, PDF or image, up to 20 MB)</label><input id="lf" type="file" accept="video/mp4,video/webm,.pdf,image/*"></div><div class="row"><button class="btn btn-p ladd" type="button">Add lesson</button><span id="lm" role="status"></span></div>'+(ls.length?'<ul class="ticks">'+ls.map(function(l,i){return '<li>'+(i+1)+'. '+esc(l.title)+' ('+esc(l.kind)+') <button class="chip ldel" type="button" data-c="'+esc(cid)+'" data-l="'+esc(l.id)+'">Delete</button></li>'}).join('')+'</ul>':'<p class="lead">No lessons yet for this course.</p>');
+ o+='<h2 style="margin-top:2.5rem">Learning: students</h2>';
+ o+=ENRALL.length?'<div class="tw"><table><tr><th>Student</th><th>Course</th><th>Access</th><th>Progress</th><th>Certificate</th></tr>'+ENRALL.map(function(e){var c=L.filter(function(x){return x.id===e.cid})[0]||{id:e.cid,title:e.cid},g=ACCALL.some(function(a){return a.uid===e.uid&&a.cid===e.cid}),p=pct(c,((PRGALL[e.uid]||{}).done||{})[e.cid]),has=ALLC.some(function(a){return a.uid===e.uid&&a.cid===e.cid});
+  return '<tr><td>'+esc(e.name||e.uid)+'</td><td>'+esc(c.title)+'</td><td>'+(c.free?'Free':g?'Granted':'<button class="chip grant" type="button" data-u="'+esc(e.uid)+'" data-c="'+esc(e.cid)+'">Grant after payment</button>')+'</td><td>'+p+'%</td><td>'+(has?'Issued':p===100?'<button class="chip issue" type="button" data-u="'+esc(e.uid)+'" data-c="'+esc(e.cid)+'" data-n="'+esc(e.name||'')+'">Issue</button>':'')+'</td></tr>'}).join('')+'</table></div>':'<p class="lead">No enrolments yet.</p>';
+ var sb=[];Object.keys(PRGALL).forEach(function(u){((PRGALL[u]||{}).subs||[]).forEach(function(s){var e=ENRALL.filter(function(z){return z.uid===u})[0]||{};sb.push('<li><b>'+esc(e.name||u)+'</b>: '+esc((s.text||'').slice(0,200))+(pfOk(s.file)?' <a href="'+esc(s.file)+'" target="_blank" rel="noopener">file</a>':'')+'</li>')})});
+ return o+'<h3>Assignment submissions</h3>'+(sb.length?'<ul class="ticks">'+sb.join('')+'</ul>':'<p class="lead">None yet.</p>')}
+function startLive3(){
+ var w=function(p,fn){DB.doc(p+UID).onSnapshot(function(s){fn(s.exists?s.data():{});drawLearn()},function(){})};
+ w('enrol/',function(d){ENR=d.items||[]});w('access/',function(d){ACC=d.items||[]});w('progress/',function(d){PRG={done:d.done||{},subs:d.subs||[]}});w('certs/',function(d){CRT=d.items||[]});
+ DB.collection('lessons').onSnapshot(function(q){LS={};q.docs.forEach(function(d){LS[d.id]=(d.data()||{}).items||[]});drawLearn();if(STAFF)drawStaff()},function(){});
+ if(STAFF){var col=function(n,fn){DB.collection(n).onSnapshot(function(q){fn(q.docs);drawStaff()},function(){})},flat=function(ds){var a=[];ds.forEach(function(d){((d.data()||{}).items||[]).forEach(function(i){a.push(Object.assign({uid:d.id},i))})});return a};
+  col('enrol',function(ds){ENRALL=flat(ds)});col('access',function(ds){ACCALL=flat(ds)});col('certs',function(ds){ALLC=flat(ds)});col('progress',function(ds){PRGALL={};ds.forEach(function(d){PRGALL[d.id]=d.data()||{}})})}}
+document.addEventListener('change',function(e){if(e.target.id==='lc'){LC=e.target.value;if(STAFF)drawStaff()}});
+document.addEventListener('click',async function(ev){var b=ev.target.closest('.lo,.ls,.lback,.ldone,.asub,.cprint,.enrol,.grant,.issue,.ladd,.ldel');if(!b)return;var cl=function(k){return b.classList.contains(k)},cf=function(id){return acList().filter(function(x){return x.id===id})[0]||{}};
+ try{
+ if(cl('lo')){CUR=b.dataset.id;LES=null;drawLearn()}
+ else if(cl('ls')){LES=b.dataset.id;drawLearn()}
+ else if(cl('lback')){CUR=null;drawLearn()}
+ else if(cl('ldone')){var d=(PRG.done[CUR]||[]).slice(),i=d.indexOf(b.dataset.id);if(i>-1)d.splice(i,1);else d.push(b.dataset.id);PRG.done[CUR]=d;await savePrg()}
+ else if(cl('asub')){var m=$('as-m'),t=$('as-t').value.trim(),f=$('as-f').files[0],url='';if(!t&&!f){m.textContent='Write an answer or attach a file.';return}
+  if(f){if(f.size>20*1048576){m.textContent='File over 20 MB.';return}var as=await claude.use('assets');if(as)url='/_blob/'+(await as.upload(f)).id}
+  PRG.subs.push({cid:CUR,lid:LES,text:t,file:url,at:Date.now()});var d2=(PRG.done[CUR]||[]).slice();if(d2.indexOf(LES)<0)d2.push(LES);PRG.done[CUR]=d2;await savePrg()}
+ else if(cl('cprint')){var r=CRT.filter(function(z){return z.no===b.dataset.n})[0];if(!r)return;$('pfd').innerHTML='<div style="text-align:center;padding:1.5rem;border:6px double #E9A52B;color:#071B35;background:#fff"><p style="letter-spacing:.3em;font-weight:600">BRIGHTSTAR ACADEMY</p><h2>Certificate of Completion</h2><p>This certifies that</p><h2 style="color:#F28C28">'+esc(r.name)+'</h2><p>has successfully completed</p><h3>'+esc(r.title)+'</h3><p>Issued '+new Date(r.at).toLocaleDateString()+' · No. '+esc(r.no)+'</p><p style="font-size:.8rem">Brightstar Incorporations</p></div><div class="row noprint"><button class="btn btn-p" id="cpr" type="button">Print / Save PDF</button><button class="btn btn-s" id="cx" type="button" style="color:var(--text)">Close</button></div>';$('cpr').onclick=function(){window.print()};$('cx').onclick=function(){$('pfd').close()};$('pfd').showModal()}
+ else if(cl('enrol')){var em=$('enm');if(!DB){em.textContent='Please sign in with a Brightstar student account to enrol. Ask Brightstar for an invitation.';return}
+  if(ENR.some(function(e){return e.cid===b.dataset.id})){em.textContent='You have already enrolled.';return}
+  var nm=prompt('Your full name (used on your certificate):');if(!nm||!nm.trim())return;await addTo('enrol/'+UID,{cid:b.dataset.id,name:nm.trim(),at:Date.now()});em.textContent=cf(b.dataset.id).free?'You are enrolled. Open My Learning to start.':'Enrolment request sent. Brightstar will confirm your access after payment is verified.'}
+ else if(cl('grant')){await addTo('access/'+b.dataset.u,{cid:b.dataset.c,at:Date.now(),by:UID})}
+ else if(cl('issue')){await addTo('certs/'+b.dataset.u,{cid:b.dataset.c,no:mkref().replace('BSI-','CERT-'),title:cf(b.dataset.c).title||'',name:b.dataset.n,at:Date.now()})}
+ else if(cl('ladd')){var lm=$('lm'),cid=$('lc').value,lt=$('lt').value.trim();if(!lt){lm.textContent='Add a lesson title.';return}var lu='',lf=$('lf').files[0];
+  if(lf){if(lf.size>20*1048576){lm.textContent='File over 20 MB.';return}var as2=await claude.use('assets');lu='/_blob/'+(await as2.upload(lf)).id}
+  await DB.doc('lessons/'+cid).set({items:(LS[cid]||[]).concat([{id:'l'+Date.now().toString(36),title:lt,kind:$('lk').value,body:$('lb').value,url:lu}])})}
+ else if(cl('ldel')){if(confirm('Delete this lesson?'))await DB.doc('lessons/'+b.dataset.c).set({items:(LS[b.dataset.c]||[]).filter(function(x){return x.id!==b.dataset.l})})}
+ }catch(x){}});
+drawLearn();
+// Routing (plain #name hashes)
+var R=["home","about","services","portfolio","academy","contact","login","start","client","staff","quotation","invoice","learn"];
+function route(){var r=location.hash.slice(1);if(R.indexOf(r)<0)r="home";
+ var vid=(r==="quotation"||r==="invoice")?"doc":r;R.concat("doc").forEach(function(x){var e=$("v-"+x);if(e)e.classList.toggle("on",x===vid)});if(vid==="doc")setDoc(r);reveal();
+ [].forEach.call(document.querySelectorAll("nav a[data-r]"),function(a){a.classList.toggle("on",a.dataset.r===r)});
+ $("nav").classList.remove("open");$("menu").setAttribute("aria-expanded","false");window.scrollTo(0,0);
+ document.title=(r==="home"?"":r[0].toUpperCase()+r.slice(1)+" | ")+"Brightstar Incorporations"}
+window.addEventListener("hashchange",route);route();
+document.addEventListener("click",function(e){var a=e.target.closest("[data-svc]");if(a)setTimeout(function(){$("bs").value=a.dataset.svc;$("bs").onchange()},0)});
+$("menu").onclick=function(){var o=$("nav").classList.toggle("open");this.setAttribute("aria-expanded",o)};
+</script>
+</body>
+</html>
